@@ -1,7 +1,7 @@
 # 1. Idea Brainstorming
 
 <details>
-<summary> 아이디어 브레인스토밍 </summary> 
+<summary> ## 아이디어 브레인스토밍 </summary> 
     
 - 동시성( 제한된 자원 - 선착순 / 결제(포인트) / 쿠폰 )
 - 조회 성능 최적화 ( 검색 성능 최적화 - DB(인덱스) , 쿼리 최적화 )
@@ -45,7 +45,7 @@
 # 2. Idea extraction
 
 <details>
-<summary> 아이디어 추출 </summary>  
+<summary> ## 아이디어 추출 </summary>  
 
 
    - 이커머스 ( 컴퓨터, 노트북, 컴퓨터 부품 -> 추후 데이터 확보를 위해 상품 종류 변경 )  
@@ -57,7 +57,7 @@
 </details>  
 
 <details>
-<summary> 각 서비스 최소 기능 식별 </summary>  
+<summary> ## 각 서비스 최소 기능 식별 </summary>  
 
     
 검색   
@@ -86,7 +86,7 @@
 # 3. Userflow
 
 <details>
-<summary> 유저플로우 </summary>
+<summary> ## 유저플로우 </summary>
 ![image](https://github.com/challenge-first/.github/assets/134407121/ea426a6b-87f4-4ee6-9aa7-2a17e7b0916c)
 </details>  
 
@@ -95,7 +95,7 @@
 # 4. Requirements definition  
 
 <details>
-<summary> 요구사항 정립 </summary>
+<summary> ## 요구사항 정립 </summary>
 [MaybeZone 요구사항 정립.pdf](https://github.com/challenge-first/.github/files/12743041/MaybeZone.pdf)
 </details>  
 
