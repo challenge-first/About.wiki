@@ -6,6 +6,6 @@
 
 - 조회 성능 개선
 
-# Concurrency
+# Concurrency Control
 
 - 동시성 제어
