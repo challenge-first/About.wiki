@@ -6,5 +6,4 @@
 - 백엔드 4명으로 구성된 팀 입니다.
 - MSA 적용, 대규모 트래픽 처리 및 동시성 제어, 서비스 간의 동기, 비동기 처리, 소프트웨어 아키텍처 변화를 목표로 프로젝트를 진행했습니다.
 
-
-https://github.com/challenge-first/.github/assets/134407121/d2e984da-567f-4e00-bd3d-7bd108edc418
+![MaybeZone](https://github.com/challenge-first/.github/assets/134407121/6bf74f30-8763-405e-8139-1b9524573f10)
