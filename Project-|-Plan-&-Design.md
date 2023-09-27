@@ -94,10 +94,9 @@
 
 # 4. Requirements definition  
 
-<details>
-<summary> 요구사항 정립 </summary>
+- ## 요구사항 정립 
 [MaybeZone 요구사항 정립.pdf](https://github.com/challenge-first/.github/files/12743041/MaybeZone.pdf)
-</details>  
+
 
 * * *  
 
