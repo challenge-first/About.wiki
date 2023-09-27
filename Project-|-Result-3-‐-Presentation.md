@@ -1,8 +1,8 @@
-# 1.중간 발표 Presentation
+# 1.Midterm Presentation
 
 - 중간 발표
 
-# 2.최종 발표 Presentation
+# 2.Final Presentation
 
 - 최종 발표
 
