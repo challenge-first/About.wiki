@@ -103,10 +103,9 @@
 
 # 5. Domain Driven Design  
 
-<details>
-<summary> 이벤트스토밍 </summary>
+이벤트스토밍
 ![image](https://github.com/challenge-first/.github/assets/134407121/6eda8274-429a-4386-9d76-c68cf1d83844)
-</details>  
+ 
  
  
 <details>
