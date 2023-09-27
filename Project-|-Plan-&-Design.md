@@ -103,20 +103,20 @@
 
 # 5. Domain Driven Design  
 
-- 이벤트스토밍
+- ## 이벤트스토밍
 ![image](https://github.com/challenge-first/.github/assets/134407121/6eda8274-429a-4386-9d76-c68cf1d83844)  
   
 
  
-- 컨텍스트 매핑
+- ## 컨텍스트 매핑
 ![image](https://github.com/challenge-first/.github/assets/134407121/9cd519d3-63bc-4b85-a39f-1b90d2ad61e4)
   
 
 
-- 도메인 분리
+- ## 도메인 분리
 ![image](https://github.com/challenge-first/.github/assets/134407121/2184c7ae-0fee-4034-862b-8c357aa4c9f6)  
   
 
 
-- 도메인 분리
+- ## ERD
 ![image](https://github.com/challenge-first/.github/assets/134407121/3f813f99-be0e-44f8-bb5a-75d423ea0003)
