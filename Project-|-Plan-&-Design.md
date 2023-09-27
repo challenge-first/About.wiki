@@ -85,17 +85,18 @@
 * * *  
 # 3. Userflow
 
-<details>
-<summary> 유저플로우 </summary>
-![image](https://github.com/challenge-first/.github/assets/134407121/ea426a6b-87f4-4ee6-9aa7-2a17e7b0916c)
-</details>  
+
+- ## 유저플로우
+![image](https://github.com/challenge-first/.github/assets/134407121/f388334e-cefa-4b28-b123-14783c914309)
+
 
 * * *  
 
 # 4. Requirements definition  
 
-- ## 요구사항 정립 
-[MaybeZone 요구사항 정립.pdf](https://github.com/challenge-first/.github/files/12743041/MaybeZone.pdf)
+
+- ## 요구사항 정립
+![image](https://github.com/challenge-first/.github/assets/134407121/1f385f2a-1627-40a9-a428-dee41cab4ba0)
 
 
 * * *  
