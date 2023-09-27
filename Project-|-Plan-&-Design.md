@@ -87,7 +87,7 @@
 
 
 - ## 유저플로우
-![image](https://github.com/challenge-first/.github/assets/134407121/f388334e-cefa-4b28-b123-14783c914309)
+![image](https://github.com/challenge-first/.github/assets/134407121/3c75927c-2ac5-49a0-a70a-a6152117f92d)
 
 
 * * *  
