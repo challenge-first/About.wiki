@@ -1,4 +1,4 @@
-# 챌린지 팀 10조 'MaybeZone'
+# Ecommerce Platform 'MaybeZone'
 
 안녕하세요, 이노베이션 in 동북 실전프로젝트 챌린지 10팀입니다.
 
