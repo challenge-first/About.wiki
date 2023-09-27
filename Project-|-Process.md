@@ -55,7 +55,7 @@
 - 성능 테스트, 코드 리팩토링, __최종 발표__ 
 
 <details>
-<summary> 5 주차 기술멘토링 </summary>  
+<summary> 6 주차 기술멘토링 </summary>  
     
   - 
 </details>
