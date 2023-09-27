@@ -1,4 +1,4 @@
-# 1 Ground Rule
+# 1. Ground Rule
 
 - 점심 시간 12시 - 1시
 - 저녁 시간 6시 - 7시
@@ -11,7 +11,7 @@
 
 * * *  
 
-# 2 Code Convention  
+# 2. Code Convention  
 
 - 카멜케이스 사용
 - 메서드, 변수 이름이 짧은 이름보다 명확한 이름으로 명명
@@ -38,7 +38,7 @@
 
 * * *  
 
-# 3 Commit Convention  
+# 3. Commit Convention  
 
 <html>
 <body>
@@ -49,19 +49,19 @@
 
 태그 이름 | 설명 |  
 -- | -- |
-feat: 내용 | 새로운 기능 추가 |  
-fix: | 버그 수정 |  
-docs | 문서 수정 |  
-refactor | 코드 리팩토링 |  
-test | 테스트 및 테스트 리팩토링 코드 작성(프로덕션 코드 변경 X) |  
-chore | 빌드 업무 수정, 패키지 매니저 설정 및 수정(프로덕션 코드 변경 X) |  
-style | 코드 수정은 없지만, 코드 포맷 변경시 작성 |  
-design | CSS 등 사용자 UI 디자인 변경 |  
-comment | 필요한 주석 추가 및 변경(프로덕션 코드 변경 X) |  
-rename | 파일 및 폴더를 수정하는 작업 |  
-remove | 파일 및 폴더를 삭제하는 작업 |  
-init | 초기 환경설정 |  
-!HOTFIX: | 급하게 치명적인 버그를 고쳐야 하는 경우 |  
+feat: 내용 | 새로운 기능 추가
+fix: | 버그 수정
+docs | 문서 수정
+refactor | 코드 리팩토링
+test | 테스트 및 테스트 리팩토링 코드 작성(프로덕션 코드 변경 X)
+chore | 빌드 업무 수정, 패키지 매니저 설정 및 수정(프로덕션 코드 변경 X)
+style | 코드 수정은 없지만, 코드 포맷 변경시 작성
+design | CSS 등 사용자 UI 디자인 변경
+comment | 필요한 주석 추가 및 변경(프로덕션 코드 변경 X)
+rename | 파일 및 폴더를 수정하는 작업
+remove | 파일 및 폴더를 삭제하는 작업
+init | 초기 환경설정
+!HOTFIX: | 급하게 치명적인 버그를 고쳐야 하는 경우
 
 
 </li>
@@ -69,6 +69,3 @@ init | 초기 환경설정 |  
 <!--EndFragment-->
 </body>
 </html>
-
-
-
