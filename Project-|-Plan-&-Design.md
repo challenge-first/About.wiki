@@ -96,7 +96,7 @@
 
 
 - ## 요구사항 정립
-![image](https://github.com/challenge-first/.github/assets/134407121/1f385f2a-1627-40a9-a428-dee41cab4ba0)
+![image](https://github.com/challenge-first/.github/assets/134407121/252a43f3-d840-4fbe-ade2-a4237246ac27)
 
 
 * * *  
