@@ -5,5 +5,3 @@
 # 2.Technical Decisions
 
 - 기술적 의사결정
-
-# 3. 미정
