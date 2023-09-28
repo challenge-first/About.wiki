@@ -1,4 +1,4 @@
-- ## 1. 아이디어 브레인스토밍
+## 1. 아이디어 브레인스토밍
 
 <details>
 <summary> 아이디어 브레인스토밍 </summary> 
@@ -42,7 +42,7 @@
 
 * * *  
 
-- ## 2. 아이디어 추출
+## 2. 아이디어 추출
 
 <details>
 <summary> 아이디어 추출 </summary>  
@@ -83,24 +83,30 @@
 </details>  
 
 * * *  
-- ## 3. 유저플로우
+## 3. 유저플로우  
+
 <br/>
 
 </br>
+
 ![image](https://github.com/challenge-first/.github/assets/134407121/3c75927c-2ac5-49a0-a70a-a6152117f92d)
 
 * * *  
 
-- ## 4. 요구사항 정립
+## 4. 요구사항 정립  
+
+
 <br/>
 
-</br>
+</br>  
+
+
 ![image](https://github.com/challenge-first/.github/assets/134407121/252a43f3-d840-4fbe-ade2-a4237246ac27)
 
 
 * * *  
 
-- ## 5. 도메인 주도 설계  
+## 5. 도메인 주도 설계  
 
 - 5-1. 이벤트스토밍
 ![image](https://github.com/challenge-first/.github/assets/134407121/6eda8274-429a-4386-9d76-c68cf1d83844)  
