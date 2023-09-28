@@ -1,6 +1,8 @@
-# 1.서비스 아키텍처
+# 1.서비스 아키텍처  
+  
+![image](https://github.com/challenge-first/About/assets/134407121/f32017ad-edd1-44d5-a05a-518aede2c933)
 
-- 서비스 아키텍처   
+- 설명 
 
 * * *
 
