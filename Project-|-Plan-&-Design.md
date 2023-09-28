@@ -119,7 +119,12 @@
 
 - 5-1. 이벤트스토밍  
 - 설명
+    
+<br/>  
   
+
+
+</br>
 
 
 ![image](https://github.com/challenge-first/.github/assets/134407121/9cd519d3-63bc-4b85-a39f-1b90d2ad61e4)  
@@ -127,12 +132,23 @@
 - 5-2. 컨텍스트 매핑  
 - 설명  
   
+<br/>  
+  
+
+
+</br>
 
   
 ![image](https://github.com/challenge-first/.github/assets/134407121/2184c7ae-0fee-4034-862b-8c357aa4c9f6)  
   
 - 5-3. 도메인 분리  
-- 설명
+- 설명  
+
+<br/>  
+  
+
+
+</br>
   
 
 
