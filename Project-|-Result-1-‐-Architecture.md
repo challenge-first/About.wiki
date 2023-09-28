@@ -1,14 +1,14 @@
-# 1.Service Architecture
+# 1.서비스 아키텍처
 
 - 서비스 아키텍처   
 
 * * *
 
-# 2.Monolith
+# 2.모놀리스
 
 - 모놀리스
 
-# 3.Micro Service Architecture
+# 3.MSA
 
 - MSA
 
@@ -16,14 +16,14 @@
 * * *  
 
 
-# 4.Layered Architecture
+# 4.레이어드 아키텍처
 
 - 3레이어 아키텍처
 
-# 5.Event Driven Architecture
+# 5.EDA
 
 - 이벤트 주도 아키텍처
 
-# 6.Hexagonal Architecture
+# 6.헥사고날 아키텍처
 
 - 헥사고날 아키텍처
