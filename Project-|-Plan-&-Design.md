@@ -58,7 +58,11 @@
 
 <details>
 <summary> 각 서비스 최소 기능 식별 </summary>  
+<br/>  
+  
 
+
+</br>
     
 1.검색   
    - 검색어별 순위
