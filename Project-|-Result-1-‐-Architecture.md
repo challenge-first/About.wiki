@@ -37,11 +37,11 @@
 
 # 5.헥사고날 아키텍처  
   
-![헥사고날 적용 후 1](https://github.com/challenge-first/About/assets/134407121/8e10bdc0-6661-4d7e-b7e0-a9d7f23f15a4)
+![헥사고날 적용 후 1](https://github.com/challenge-first/About/assets/134407121/8e10bdc0-6661-4d7e-b7e0-a9d7f23f15a4)  
+
 <br/>  
   
 </br>  
-  
 ![헥사고날 적용 후 2](https://github.com/challenge-first/About/assets/134407121/d1a3fdf3-0ab1-413e-86ff-12dfd2828c54)
 
 - 헥사고날 아키텍처
