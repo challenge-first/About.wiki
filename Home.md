@@ -23,4 +23,5 @@
 
 
 </br>
-![MaybeZone](https://github.com/challenge-first/.github/assets/134407121/6bf74f30-8763-405e-8139-1b9524573f10)
+
+![MaybeZone](https://github.com/challenge-first/About/assets/134407121/ddf6859c-d4fa-4971-a9c7-a7aaa2359cbe)
