@@ -83,39 +83,39 @@
 </details>  
 
 * * *  
-- # 3. 유저플로우
+- ## 3. 유저플로우
+<br/>
 
-
-- 유저플로우
+</br>
 ![image](https://github.com/challenge-first/.github/assets/134407121/3c75927c-2ac5-49a0-a70a-a6152117f92d)
 
 * * *  
 
-# 4. Requirements definition  
+- ## 4. 요구사항 정립
+<br/>
 
-
-- 요구사항 정립
+</br>
 ![image](https://github.com/challenge-first/.github/assets/134407121/252a43f3-d840-4fbe-ade2-a4237246ac27)
 
 
 * * *  
 
-# 5. Domain Driven Design  
+- ## 5. 도메인 주도 설계  
 
-- 5-1.이벤트스토밍
+- 5-1. 이벤트스토밍
 ![image](https://github.com/challenge-first/.github/assets/134407121/6eda8274-429a-4386-9d76-c68cf1d83844)  
   
 
  
-- 5-2.컨텍스트 매핑
+- 5-2. 컨텍스트 매핑
 ![image](https://github.com/challenge-first/.github/assets/134407121/9cd519d3-63bc-4b85-a39f-1b90d2ad61e4)
   
 
 
-- 5-3.도메인 분리
+- 5-3. 도메인 분리
 ![image](https://github.com/challenge-first/.github/assets/134407121/2184c7ae-0fee-4034-862b-8c357aa4c9f6)  
   
 
 
-- 5-4.ERD
+- 5-4. ERD
 ![image](https://github.com/challenge-first/.github/assets/134407121/3f813f99-be0e-44f8-bb5a-75d423ea0003)
