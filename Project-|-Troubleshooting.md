@@ -1,19 +1,19 @@
-# 1.MSA
+# 1.MSA 설계
 
 - MSA 설계
 
-# 2.Event Architecture
+# 2.이벤트 아키텍처 설계
 
 - 이벤트 아키텍처 설계
 
-# 3.Data Search & Read
+# 3.데이터 검색 & 조회
 
 - 데이터 검색 & 조회
 
-# 4.Sync/Async
+# 4.동기,비동기 처리
 
 - 동기,비동기 처리
 
-# 5.Concurrency Control
+# 5.동시성 제어
 
 - 동시성 제어
