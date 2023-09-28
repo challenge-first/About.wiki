@@ -1,4 +1,4 @@
-# 1. Idea Brainstorming
+- ## 1. 아이디어 브레인스토밍
 
 <details>
 <summary> 아이디어 브레인스토밍 </summary> 
@@ -42,7 +42,7 @@
 
 * * *  
 
-# 2. Idea extraction
+- ## 2. 아이디어 추출
 
 <details>
 <summary> 아이디어 추출 </summary>  
@@ -83,7 +83,7 @@
 </details>  
 
 * * *  
-# 3. Userflow
+- # 3. 유저플로우
 
 
 - 유저플로우
