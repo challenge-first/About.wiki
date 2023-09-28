@@ -9,7 +9,9 @@
 <summary> 1 주차 기술멘토링 </summary>  
     
   - 
-</details> 
+</details>  
+
+* * *  
 
 # 2. 2023.08.05 ~ 2023.08.12
 
@@ -20,7 +22,9 @@
 <summary> 2 주차 기술멘토링 </summary>  
     
   - 
-</details>
+</details>  
+
+* * *  
 
 # 3. 2023.08.12 ~ 2023.08.19
 
@@ -32,7 +36,9 @@
 <summary> 3 주차 기술멘토링 </summary>  
     
   - 
-</details>
+</details>  
+
+* * *  
 
 # 4. 2023.08.19 ~ 2023.08.26  
 
@@ -43,7 +49,9 @@
 <summary> 4 주차 기술멘토링 </summary>  
     
   - 
-</details>
+</details>  
+
+* * *  
 
 # 5. 2023.08.26 ~ 2023.09.02
 
@@ -56,7 +64,9 @@
 <summary> 5 주차 기술멘토링 </summary>  
     
   - 
-</details>
+</details>  
+
+* * *  
 
 # 6. 2023.09.02 ~ 2023.09.06
 
