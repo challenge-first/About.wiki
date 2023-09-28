@@ -35,7 +35,7 @@
   
 ![검색 성능 지표](https://github.com/challenge-first/About/assets/134407121/24e9acc5-6a3b-4511-8ce1-fe7d704b7b28)    
   
--설명
+- 설명
 
 
 - 조회 성능 개선 정리
