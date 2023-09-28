@@ -1,5 +1,6 @@
 ![1ck](https://github.com/challenge-first/About/assets/134407121/f2994e81-d7ed-4d7c-bc2f-f164114a75cf)
-![MaybeZone](https://github.com/challenge-first/About/assets/134407121/1a69a515-7b69-49c2-83e2-108eb2de1651)
+![MaybeZone](https://github.com/challenge-first/About/assets/134407121/b9403a3f-2866-49ae-9320-f08f292201bd)
+
 
 안녕하세요, 이노베이션 in 동북 실전프로젝트 챌린지 10팀입니다.
 
