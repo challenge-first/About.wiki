@@ -7,14 +7,15 @@
   
 ![이벤트 지표2](https://github.com/challenge-first/About/assets/134407121/ccc7f233-656b-4feb-935f-59e0fa3719b7)  
   
-- 설명  
   
 <br/>  
   
-</br>
+  
+  
+</br>  
 
+- 설명  
 
-- 선착순 이벤트 성능 개선 정리
   
 * * *  
 
