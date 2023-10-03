@@ -2,16 +2,11 @@
   
 ![image](https://github.com/challenge-first/About/assets/134407121/f32017ad-edd1-44d5-a05a-518aede2c933)
 
-<details>
-<summary> 설명 </summary>  
-
 1. API Gateway에서 Eureka를 통해 서비스의 물리적 주소 탐색합니다
 2. 독립적으로 배포된 서비스가 들어온 요청 처리하고 서비스 간 통신은 OpenFeign, Kafka를 활용하였습니다.
 3. 그리고 프로메테우스, 그라파나, zipkin을 활용한 서비스 모니터링 시스템을 구축하였습니다.
 4. 마지막으로 도커와 깃헙 액션을 이용해 CI/CD를 진행하였습니다.
 </details>  
-
-<details>
 <summary> 기술적 의사결정 </summary>  
 
 - MSA
