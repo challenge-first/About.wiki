@@ -55,20 +55,20 @@
     - Single Thread의 특징과 SortedSet자료구조를 사용하여 데이터의 무결성과 순서를 보장할 수 있고, In-memory DB의 높은 처리량의 장점을 가진 Redis로 대기열을 구현하기로 결정
 
    - 대기열 서버 구현 방식 후보
-    - (1안) 분산 락을 활용한 대기열 서버
+        - (1안) 분산 락을 활용한 대기열 서버
         - Redis에 이벤트 총원에 대한 정보를 저장하여, 대기열 key의 크기와 이벤트 총원을 비교.
         대기열 key에 들어온 요청을 Message Queue를 이용하여 쿠폰 발급 서버에 전달하는 방식. 대기열 key의 크기와 이벤트 총원을 비교할 때 race condition 발생
         - Redis Redisson 의 분산 락을 활용하여 동시성 문제 해결
         - 락을 지원하는 Lettuce 와 Redisson 중 Redisson 선택 이유
             - Lettuce 는 스핀 락 기반이라 성능저하에 큰 요인이라고 판단. pub sub 방식인 Redisson 선택  
 
-    - (2안) 스케줄러를 활용한 대기열 서버
+        - (2안) 스케줄러를 활용한 대기열 서버
         - Redis의 Sorted Set자료구조를 사용하여 사용자의 요청 데이터를 시간 순서대로 정렬한 후, 스케쥴러를 통해 주기적으로 일정량의 요청 데이터를 Message Queue를 이용하여 쿠폰 발급 서버에 전달하는 방식  
   
-    - 1안 방식 테스트 결과 
+        - 1안 방식 테스트 결과 
 ![Untitled (1)](https://github.com/challenge-first/About/assets/134407121/bc5da78b-4660-42d7-978c-bc0490a70acf)  
   
-    - 2안 방식 테스트 결과   
+        - 2안 방식 테스트 결과   
 ![Untitled (2)](https://github.com/challenge-first/About/assets/134407121/e5783347-0c65-4aac-b483-8be1677602ca)  
   
     - 테스트 환경
