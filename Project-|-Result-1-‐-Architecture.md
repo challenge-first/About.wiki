@@ -3,7 +3,7 @@
 ![image](https://github.com/challenge-first/About/assets/134407121/f32017ad-edd1-44d5-a05a-518aede2c933)  
   
   
-<details/>  
+<details>  
 <summary> 기술적 의사결정 </summary>  
 
 - MSA
