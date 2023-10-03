@@ -23,9 +23,14 @@
 # 2.조회 성능 개선  
 
   
-![검색 성능 지표](https://github.com/challenge-first/About/assets/134407121/24e9acc5-6a3b-4511-8ce1-fe7d704b7b28)    
+![검색 성능 지표](https://github.com/challenge-first/About/assets/134407121/24e9acc5-6a3b-4511-8ce1-fe7d704b7b28)     
+  
+  
+<br/>  
+  
+  
+  
+</br>  
+ 
   
 - 설명
-
-
-- 조회 성능 개선 정리
