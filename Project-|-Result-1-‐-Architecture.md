@@ -1,4 +1,4 @@
-# 1.서비스 아키텍처  
+# 1. 서비스 아키텍처  
   
 ![image](https://github.com/challenge-first/About/assets/134407121/f32017ad-edd1-44d5-a05a-518aede2c933)  
    
@@ -87,7 +87,7 @@
 
 * * *
 
-# 2.모놀리스
+# 2. 모놀리스
 
 
 - 모놀리스  
@@ -96,7 +96,7 @@
 * * *  
 
 
-# 3.MSA  
+# 3. MSA  
 
 ![분산추적 3](https://github.com/challenge-first/About/assets/134407121/89f3aa0b-801c-45db-8550-b92d1c6f7f57)
 
@@ -148,7 +148,7 @@
 * * *  
 
 
-# 4.레이어드 아키텍처
+# 4. 레이어드 아키텍처
   
 ![헥사고날 적용 전 1](https://github.com/challenge-first/About/assets/134407121/bd1e598f-cda4-420b-b18f-5dc58c906640)  
 <br/>  
@@ -172,7 +172,7 @@
 
   
 
-# 5.헥사고날 아키텍처  
+# 5. 헥사고날 아키텍처  
   
 ![헥사고날 적용 후 1](https://github.com/challenge-first/About/assets/134407121/8e10bdc0-6661-4d7e-b7e0-a9d7f23f15a4)  
 <br/>  
@@ -201,7 +201,7 @@
 
   
 
-# 6.EDA
+# 6. EDA
 
 - 이벤트 주도 아키텍처  
   
