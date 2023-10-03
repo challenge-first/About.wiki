@@ -26,8 +26,6 @@
 <summary> 대기열 서버 </summary>  
 <br/>  
   
-
-
 </br>  
   
   
@@ -72,8 +70,6 @@
 <summary> Redis 순서 보장 </summary>  
 <br/>  
   
-
-
 </br>  
   
   
@@ -84,11 +80,39 @@
   
   
 <details>
+<summary> API Gateway 병목 현상 </summary>  
+<br/>  
+  
+</br>  
+  
+  
+   - 대기열 서버를 Scale-up, Scale-out 해도 Gateway의 CPU 사용량이 급증하는 문제로, TPS 및 MTT가 현저히 낮아지는 문제 발생.
+
+   - Gateway server Scale-up 으로 병목 문제 해결.
+</details>  
+  
+  
+<details>
+<summary> 스케줄링 중복 실행 </summary>  
+<br/>  
+  
+</br>  
+  
+  
+   - 구현 초기 스케줄링 로직은 대기열 서버에 위치, 대기열 서버가 다중 서버로 변경됨에 따라 스케줄링이 중복 실행되는 문제 발생.
+   - 스케줄링 서버를 분리하기로 결정
+    - 스케쥴링 서버 분리 이유
+        - 대기열 서버는 높은 트래픽을 처리해야하는 서버로서, 요청을 안정적으로 저장하고 관리하는 역할을 수행해야 함.
+        - 부가적인 작업을 최소화하고, 주 업무에만 집중하는 것이 더 나을 것으로 판단.
+    - 스케줄링 서버를 단일로 구성할 시 장애에 취약하므로 다중 서버로 구성
+        - 각 스케줄링 서버마다 스케줄러가 중복 실행되므로, ScheduleLock을 이용하여 Lock을 선점한 스케줄러가 동작하도록 구현하였음
+</details>
+  
+  
+<details>
 <summary> 정리 </summary>  
 <br/>  
   
-
-
 </br>  
   
   
