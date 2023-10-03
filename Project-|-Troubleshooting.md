@@ -33,7 +33,7 @@
     - Kafka와 Redis 모두 대기열 Queue로 활용할 수 있지만, Kafka의 경우 단일 파티션이 아니라면 **순서 보장**이 불가능하다.
     - Kafka를 단일 파티션으로 사용할 시 Kafka의 장점인 분산된 환경에서의 높은 처리량을 살릴 수 없을 것 같다고 판단.
     
-    → Single Thread의 특징과 SortedSet자료구조를 사용하여 데이터의 무결성과 순서를 보장할 수 있고, In-memory DB의 높은 처리량의 장점을 가진 Redis로 대기열을 구현하기로 결정
+    - Single Thread의 특징과 SortedSet자료구조를 사용하여 데이터의 무결성과 순서를 보장할 수 있고, In-memory DB의 높은 처리량의 장점을 가진 Redis로 대기열을 구현하기로 결정
     
 - 선착순 이벤트 대기열 서버 선택 과정
     - 대기열 서버 구현 방식 후보
@@ -45,41 +45,16 @@
                 - Lettuce 는 스핀 락 기반이라 성능저하에 큰 요인이라고 판단. pub sub 방식인 Redisson 선택
         - (2안) 스케줄러를 활용한 대기열 서버
             - Redis의 Sorted Set자료구조를 사용하여 사용자의 요청 데이터를 시간 순서대로 정렬한 후, 스케쥴러를 통해 주기적으로 일정량의 요청 데이터를 Message Queue를 이용하여 쿠폰 발급 서버에 전달하는 방식
-    - 1안 방식 테스트 결과
-    
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/f6286220-1b68-4744-95cb-bb35502c8419/Untitled.png)
-    
-    - 2안 방식 테스트 결과
-    - 
-        
-        ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/2a6e5f45-238a-4e34-b976-951895c7f6e7/Untitled.png)
-        
-        ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/6c8249d3-fb77-45e9-9bca-68604b09d5f3/Untitled.png)
-        
-    - 
-    
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/603697ff-9b6d-48ae-bec2-197115404a73/Untitled.png)
-    
-    - 테스트 환경
-    - Tool : nGrinder
-    - 대기열 서버 :1대 기준 (t3.medium) 
-    - VUser : 400,  
-    - Runtime : 2m
-    - 결과
-    - TPS : 262.1 -> 1495.1
-    - MTT : 1541.52 MS -> 267.82 MS
-    - 처리한 요청 수 : 28,352 → 170,530
-    - 1안의 경우, Scale-up 및 Scale-out을 통해 성능 개선을 시도했으나, Lock 으로 인해 성능 개선의 한계가 존재했다. 또한, 분산 락은 대기하는 쓰레드의 순서를 보장하지 않아 순서 보장이라는 요구사항을 충족시키지 못하여 2안을 선택했다.
 
 - Redis 명령어 순서 보장 문제
     - Redis의 데이터를 일정 개수 만큼 POP 하는 명령어인 **ZPOPMIN**$(O(log(N) * M)$을 사용해 조회한 요청 데이터들의 순서와 Redis에 저장된 순서가 일치하지 않는 문제 발생
     
-     → **ZRANGE**$(O(log(N) + M)$ 명령어로 일정 개수만큼 순서가 보장된 데이터를 조회 후 쿠폰 발급 서버로 전달, **ZREMRANGEBYRANK** $(O(log(N) + M))$ 명령어로 일정 개수만큼 삭제시키는 로직으로 변경
+    - **ZRANGE**$(O(log(N) + M)$ 명령어로 일정 개수만큼 순서가 보장된 데이터를 조회 후 쿠폰 발급 서버로 전달, **ZREMRANGEBYRANK** $(O(log(N) + M))$ 명령어로 일정 개수만큼 삭제시키는 로직으로 변경
     
 - API Gateway 병목 현상 발생
     - 대기열 서버를 Scale-up, Scale-out 해도 Gateway의 CPU 사용량이 급증하는 문제로, TPS 및 MTT가 현저히 낮아지는 문제 발생.
     
-    → Gateway server Scale-up 으로 병목 문제 해결.
+    - Gateway server Scale-up 으로 병목 문제 해결.
     
 - 스케줄링 중복 실행 문제
     - 구현 초기 스케줄링 로직은 대기열 서버에 위치, 대기열 서버가 다중 서버로 변경됨에 따라 스케줄링이 중복 실행되는 문제 발생.
