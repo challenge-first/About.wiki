@@ -98,7 +98,11 @@
 
 <details>
 <summary> MSA를 선택한 이유 </summary>  
+<br/>  
   
+
+
+</br>  
   
 
 
@@ -118,6 +122,11 @@
 <details>
 <summary> MSA 기반으로 새롭게 시도한 기술 </summary>    
   
+<br/>  
+  
+
+
+</br>
   
 
 
