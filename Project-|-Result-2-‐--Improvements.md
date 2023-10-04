@@ -32,7 +32,7 @@
 # 2. 조회 성능 개선  
 
   
-![검색 성능 지표](https://github.com/challenge-first/About/assets/134407121/24e9acc5-6a3b-4511-8ce1-fe7d704b7b28)     
+![image](https://github.com/challenge-first/About/assets/134407121/bfe4a5da-ba8b-4f03-9058-e8f641d664f9)     
   
   
 <br/>  
