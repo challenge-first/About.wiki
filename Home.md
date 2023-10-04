@@ -31,6 +31,26 @@
   
 ## 3. API 설계서  
   
-## 6-1. 회원 API
+![image](https://github.com/challenge-first/About/assets/134407121/894e0138-4d54-4713-bd29-94dd90207471)
+  
+- 회원 API
 
-[[회원 API](https://www.notion.so/7c269f63a7b946919754c2ef81c42359?pvs=21)](https://www.notion.so/7c269f63a7b946919754c2ef81c42359?pvs=21)
+![image](https://github.com/challenge-first/About/assets/134407121/62449fc2-b55d-4845-80ba-0c9daedcd667)
+  
+- 상품 API
+
+![image](https://github.com/challenge-first/About/assets/134407121/c7ad1707-fff8-4d03-a043-4f7fc427000d)
+  
+- 경매 API
+
+![image](https://github.com/challenge-first/About/assets/134407121/8581600a-28d6-4462-9373-cf0b27171cc1)
+  
+- 선착순 이벤트 API
+
+![image](https://github.com/challenge-first/About/assets/134407121/fda14f28-661d-413e-bda4-fa3ae7d17706)
+  
+- 주문 API
+
+
+
+
