@@ -1,10 +1,6 @@
 ## 1. 프로젝트 소개
 
 ![logo](https://github.com/challenge-first/About/assets/134407121/abb43cdf-99d2-40e2-9a35-2a3719707aa9)
- 
-
-  
-![MaybeZone](https://github.com/challenge-first/About/assets/134407121/be98488d-78ae-4e8c-91a8-f91b3962981d)
 
 
 
@@ -13,7 +9,10 @@
 - __이커머스 플랫폼__ 을 주제로 한 프로젝트입니다.
 - 백엔드 4명으로 구성된 팀 입니다.
 - MSA 적용, 대규모 트래픽 처리 및 동시성 제어, 소프트웨어 아키텍처 변화 등을 목표로 프로젝트를 진행했습니다. 
+    
   
+![MaybeZone](https://github.com/challenge-first/About/assets/134407121/be98488d-78ae-4e8c-91a8-f91b3962981d)  
+
   
 - [시연 영상](https://youtu.be/2ey6WT7xDc0?si=5JjYzkGk7hrGTJuZ)  
 
