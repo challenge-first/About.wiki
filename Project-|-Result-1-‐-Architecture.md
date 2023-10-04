@@ -90,7 +90,7 @@
 # 2. 모놀리스
 
 
-- [서비스 내 최소 기능들을 모놀리스로 구현한 기존 프로젝트 github Repository](https://github.com/challenge-first/server)  
+- [서비스 내 최소 기능들을 모놀리스로 구현한 기존 프로젝트 Repository](https://github.com/challenge-first/server)  
 - 모놀리스 설명(배포 어려움?, 기능에 따라 비례해지는 코드의 길이?)
   
 
@@ -165,7 +165,8 @@
 <summary> 설명 </summary>  
 
 
-   - 
+   - 기존에 사용하는 레이어드 아키텍처에서 비즈니스 로직이 작성된 Service 계층은 Kafka, Openfeign 등 실제 비즈니스와 관련성이 적은 코드까지 작성되어 있는 상태였습니다.
+   - 또한 핵심 비즈니스 로직이라고 할 수 있는 부분도 같이 작성되어 있었기 때문에, 코드의 길이가 길어질수록 가독성의 측면에서 비효율적인 모습들을 확인할 수 있었습니다.
 </details>  
   
 
