@@ -169,4 +169,13 @@
 - 추출된 Binding Context를 도메인으로 재정립한 뒤, 핵심 비즈니스 로직을 내부에 두고 서비스 간의 통신 방식을 결정한 과정입니다.  
   
 
+* * *  
+
+
+## 6. ERD  
+  
+
+![image](https://github.com/challenge-first/.github/assets/134407121/3f813f99-be0e-44f8-bb5a-75d423ea0003)  
+  
+- 설명
 
