@@ -98,10 +98,7 @@
 
 </br>
 
-![image](https://github.com/challenge-first/.github/assets/134407121/3c75927c-2ac5-49a0-a70a-a6152117f92d)  
-  
-
-- 설명
+![image](https://github.com/challenge-first/About/assets/134407121/04546e8d-1d20-4561-9110-1a4029b02d0c)  
 
 * * *  
 
@@ -116,7 +113,7 @@
 ![image](https://github.com/challenge-first/.github/assets/134407121/252a43f3-d840-4fbe-ade2-a4237246ac27)  
   
 
-- 설명
+- 프로젝트 1주차에는 대략적인 기능을 가지고 코드를 작성했지만, 진행과정에서 명확한 요구사항 정립이 필요하다는 생각이 들어 기능들을 분리하고 해당 기능들이 가져야 하는 요구사항을 자체적으로 정의해보면서 보다 명확하게 프로젝트 계획을 수립했습니다.
 
 
 * * *  
@@ -127,7 +124,7 @@
 ![image](https://github.com/challenge-first/.github/assets/134407121/6eda8274-429a-4386-9d76-c68cf1d83844)  
 
 - 5-1. 이벤트스토밍  
-- 설명
+- 이벤트 스토밍을 이용하여 서비스 간에 구분되는 Context를 식별하는 과정입니다. 해당 과정을 통하여 도메인을 먼저 구분하는 것이 아닌, 해당 프로젝트에서 발생할 수 있는 이벤트들을 브레인스토밍 방식으로 나열한 뒤, 이들의 공통적인 특성을 기반으로 하나의 Binding Context을 추출했습니다.
     
 <br/>  
   
@@ -146,7 +143,7 @@
 ![image](https://github.com/challenge-first/.github/assets/134407121/9cd519d3-63bc-4b85-a39f-1b90d2ad61e4)  
   
 - 5-2. 컨텍스트 매핑  
-- 설명  
+- 이벤트 스토밍에서 추출된 Context들을 단순화한 과정입니다. 이를 통 Context 간의 policy가 연결되어 있는 부분을 보다 쉽게 인지했습니다.
   
 <br/>  
   
@@ -166,7 +163,7 @@
 ![image](https://github.com/challenge-first/.github/assets/134407121/2184c7ae-0fee-4034-862b-8c357aa4c9f6)  
   
 - 5-3. 도메인 분리  
-- 설명  
+- 추출된 Binding Context를 도메인으로 재정립한 뒤, 핵심 비즈니스 로직을 내부에 두고 서비스 간의 통신 방식을 결정한 과정입니다.  
 
 <br/>  
   
