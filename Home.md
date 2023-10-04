@@ -47,6 +47,3 @@
 
 - [주문 API](https://www.notion.so/bf8e3bec2cf14dd8942aca07b0439f9f?v=4c96d28c5ab04fd9860f18eec8919eb5&pvs=4)
 
-
-
-
