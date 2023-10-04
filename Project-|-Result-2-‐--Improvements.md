@@ -1,8 +1,8 @@
 # 1. 선착순 이벤트 성능 개선  
      
  
-<img src="https://github.com/challenge-first/About/assets/134407121/83c22b7d-ca63-4444-bb96-d3c68f45f064" alt="Event indicator 1" style="width:100%;height:100%;">
-<img src="https://github.com/challenge-first/About/assets/134407121/ccc7f233-656b-4feb-935f-59e0fa3719b7" alt="Event Index 2" style="width:100%;height:100%;">
+<img src="https://github.com/challenge-first/About/assets/134407121/83c22b7d-ca63-4444-bb96-d3c68f45f064" alt="Event Index 1" style="width:300%;height:100%;">
+<img src="https://github.com/challenge-first/About/assets/134407121/ccc7f233-656b-4feb-935f-59e0fa3719b7" alt="Event Index 2" style="width:300%;height:100%;">
  
   
   
