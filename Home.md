@@ -1,6 +1,7 @@
 ## 1. 프로젝트 소개
 
-![1ck](https://github.com/challenge-first/About/assets/134407121/f2994e81-d7ed-4d7c-bc2f-f164114a75cf)  
+![logo](https://github.com/challenge-first/About/assets/134407121/abb43cdf-99d2-40e2-9a35-2a3719707aa9)
+ 
 
   
 ![MaybeZone](https://github.com/challenge-first/About/assets/134407121/be98488d-78ae-4e8c-91a8-f91b3962981d)
