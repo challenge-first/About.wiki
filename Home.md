@@ -29,25 +29,8 @@
 </br>  
 
   
-## 3. API 설계서
-
+## 3. API 설계서  
+  
 ## 6-1. 회원 API
 
-[[제목 없는 데이터베이스](https://www.notion.so/7c269f63a7b946919754c2ef81c42359?pvs=21)](https://www.notion.so/7c269f63a7b946919754c2ef81c42359?pvs=21)
-
-## 6-2. 상품 API
-
-[[제목 없는 데이터베이스](https://www.notion.so/b3fea121228a442d8ef1ea9df3b613c0?pvs=21)](https://www.notion.so/b3fea121228a442d8ef1ea9df3b613c0?pvs=21)
-
-## 6-3. 경매 API
-
-[[제목 없는 데이터베이스](https://www.notion.so/81c2898ee82644f489610b6bef482082?pvs=21)](https://www.notion.so/81c2898ee82644f489610b6bef482082?pvs=21)
-
-## 6-4. 이벤트 API
-
-[[제목 없는 데이터베이스](https://www.notion.so/eb457cc9f26e465282ba4fb7c69b80a6?pvs=21)](https://www.notion.so/eb457cc9f26e465282ba4fb7c69b80a6?pvs=21)
-
-## 6-5. 주문 API
-
-[[제목 없는 데이터베이스](https://www.notion.so/bf8e3bec2cf14dd8942aca07b0439f9f?pvs=21)](https://www.notion.so/bf8e3bec2cf14dd8942aca07b0439f9f?pvs=21)
-
+[[회원 API](https://www.notion.so/7c269f63a7b946919754c2ef81c42359?pvs=21)](https://www.notion.so/7c269f63a7b946919754c2ef81c42359?pvs=21)
