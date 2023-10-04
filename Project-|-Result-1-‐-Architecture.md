@@ -151,7 +151,7 @@
 * * *  
 
 
-# 4. 헥사고날 아키텍처  
+# 4. 소프트웨어 아키텍처
   
 - [기존 레이어드 아키텍처에서 헥사고날 아키텍처로 변환한 경매 Repository](https://github.com/challenge-first/auction-server)   
 
