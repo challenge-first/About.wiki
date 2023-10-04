@@ -126,7 +126,7 @@
 
 ![image](https://github.com/challenge-first/.github/assets/134407121/6eda8274-429a-4386-9d76-c68cf1d83844)  
 
-### - 이벤트스토밍  
+### 이벤트스토밍  
 - 이벤트스토밍 방식을 이용하여 서비스 간에 구분되는 Context를 식별하는 과정입니다. 해당 과정을 통하여 도메인을 먼저 구분하는 것이 아닌, 해당 프로젝트에서 발생할 수 있는 이벤트들을 브레인스토밍 방식으로 나열한 뒤, 이들의 공통적인 특성을 기반으로 하나의 Binding Context을 추출했습니다.
     
 <br/>  
@@ -145,7 +145,7 @@
 
 ![image](https://github.com/challenge-first/.github/assets/134407121/9cd519d3-63bc-4b85-a39f-1b90d2ad61e4)  
   
-### - 컨텍스트 매핑  
+### 컨텍스트 매핑  
 - 이벤트 스토밍에서 추출된 Context들을 단순화한 과정입니다. 이를 통 Context 간의 policy가 연결되어 있는 부분을 보다 쉽게 인지했습니다.
   
 <br/>  
@@ -165,7 +165,7 @@
   
 ![image](https://github.com/challenge-first/.github/assets/134407121/2184c7ae-0fee-4034-862b-8c357aa4c9f6)  
   
-### - 도메인 분리  
+### 도메인 분리  
 - 추출된 Binding Context를 도메인으로 재정립한 뒤, 핵심 비즈니스 로직을 내부에 두고 서비스 간의 통신 방식을 결정한 과정입니다.  
 
 <br/>  
@@ -186,5 +186,5 @@
 
 ![image](https://github.com/challenge-first/.github/assets/134407121/3f813f99-be0e-44f8-bb5a-75d423ea0003)  
   
-### - ERD  
+### ERD  
 - 설명
