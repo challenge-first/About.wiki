@@ -1,5 +1,10 @@
 # 1. 선착순 이벤트 성능 개선  
-     
+  
+<br/>  
+  
+  
+  
+</br>     
 
  
 ![image](https://github.com/challenge-first/About/assets/134407121/85e99dc6-596e-4f40-95b2-f81e574afc34)  ![image](https://github.com/challenge-first/About/assets/134407121/3a43c2f0-2692-490e-a15b-2fe0e61cb2f7)
