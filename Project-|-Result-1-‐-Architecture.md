@@ -90,7 +90,7 @@
 # 2. 모놀리스
 
 
-- [github](https://github.com/challenge-first/server).  
+- [mvp를 모놀리스로 구현한 github](https://github.com/challenge-first/server)  
   
 
 * * *  
