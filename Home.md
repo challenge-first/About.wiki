@@ -1,8 +1,8 @@
 ## 1. 프로젝트 소개
 
-![1ck](https://github.com/challenge-first/About/assets/134407121/f2994e81-d7ed-4d7c-bc2f-f164114a75cf)  
+![1ck](https://github.com/challenge-first/About/assets/134407121/f2994e81-d7ed-4d7c-bc2f-f164114a75cf)  <br/>  
   
-![MaybeZone](https://github.com/challenge-first/About/assets/134407121/8f8a429e-45fa-44f9-abe3-4a5eb4af34b6)
+</br>  ![MaybeZone](https://github.com/challenge-first/About/assets/134407121/8f8a429e-45fa-44f9-abe3-4a5eb4af34b6)
 
 
 안녕하세요, 이노베이션 실전프로젝트 챌린지 10조입니다.
