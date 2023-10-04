@@ -90,7 +90,7 @@
 # 2. 모놀리스
 
 
-- 모놀리스  
+- [github](https://github.com/challenge-first/server).  
   
 
 * * *  
