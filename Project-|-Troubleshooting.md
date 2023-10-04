@@ -13,8 +13,7 @@
 # 2. 선착순 이벤트 구현
   
   
-![쿠폰 발급 이벤트 설계에 대한 고민](https://github.com/challenge-first/About/assets/134407121/b6d67b45-572f-4092-9190-6cc5805bd056)
-
+![image](https://github.com/challenge-first/About/assets/134407121/9963ceea-8b8b-4b8c-8480-e950752c3b59)
 
   
   
