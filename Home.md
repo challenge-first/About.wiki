@@ -18,7 +18,9 @@
 ## 2. 서비스 아키텍처  
   
 ![image](https://github.com/challenge-first/About/assets/134407121/f32017ad-edd1-44d5-a05a-518aede2c933)
-
+  
+  
+  
 - [구체적인 설명과 기술적 의사결정은 이 곳에서 확인할 수 있습니다.](https://github.com/challenge-first/About/wiki/Project-%7C-Result-1-%E2%80%90-Architecture#1-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)  
   
 <br/>
