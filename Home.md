@@ -31,25 +31,15 @@
   
 ## 3. API 설계서  
   
-![image](https://github.com/challenge-first/About/assets/134407121/894e0138-4d54-4713-bd29-94dd90207471)
+- [회원 API](https://www.notion.so/7c269f63a7b946919754c2ef81c42359?v=2c17e5dcc8e64b379f908bcd2f663bac&pvs=4)  
   
-- 회원 API
+- [상품 API](https://www.notion.so/b3fea121228a442d8ef1ea9df3b613c0?v=6839ed0ecfd240628cdef840285ec858&pvs=4)
 
-![image](https://github.com/challenge-first/About/assets/134407121/62449fc2-b55d-4845-80ba-0c9daedcd667)
-  
-- 상품 API
+- [경매 API](https://www.notion.so/81c2898ee82644f489610b6bef482082?v=07618fe7909b44a6a80f742ca3eb6d15&pvs=4)
 
-![image](https://github.com/challenge-first/About/assets/134407121/c7ad1707-fff8-4d03-a043-4f7fc427000d)
-  
-- 경매 API
+- [선착순 이벤트 API](https://www.notion.so/eb457cc9f26e465282ba4fb7c69b80a6?v=8f6d4fb425224d5a91077548a41df5f9&pvs=4)
 
-![image](https://github.com/challenge-first/About/assets/134407121/8581600a-28d6-4462-9373-cf0b27171cc1)
-  
-- 선착순 이벤트 API
-
-![image](https://github.com/challenge-first/About/assets/134407121/fda14f28-661d-413e-bda4-fa3ae7d17706)
-  
-- 주문 API
+- [주문 API](https://www.notion.so/bf8e3bec2cf14dd8942aca07b0439f9f?v=4c96d28c5ab04fd9860f18eec8919eb5&pvs=4)
 
 
 
