@@ -29,7 +29,7 @@
 </br>  
 
   
-## 3. API 설계서  
+## 3. API
   
 - [회원 API](https://www.notion.so/7c269f63a7b946919754c2ef81c42359?v=2c17e5dcc8e64b379f908bcd2f663bac&pvs=4)  
   
