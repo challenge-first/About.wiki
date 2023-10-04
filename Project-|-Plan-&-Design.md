@@ -46,7 +46,7 @@
 
 <details>
 <summary> 아이디어 추출 </summary>  
-  
+   
   
 
 
