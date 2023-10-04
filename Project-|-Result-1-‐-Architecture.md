@@ -149,32 +149,7 @@
 * * *  
 
 
-# 4. 레이어드 아키텍처
-  
-![헥사고날 적용 전 1](https://github.com/challenge-first/About/assets/134407121/bd1e598f-cda4-420b-b18f-5dc58c906640)  
-<br/>  
-  
-</br>  
-
-
-![헥사고날 적용 전 2](https://github.com/challenge-first/About/assets/134407121/acf4c8aa-f261-48b3-8ba8-c48998e64fb6)
-  
-
-
-<details>
-<summary> 설명 </summary>  
-
-
-   - 기존에 사용하는 레이어드 아키텍처에서 비즈니스 로직이 작성된 Service 계층은 Kafka, Openfeign 등 실제 비즈니스와 관련성이 적은 코드까지 작성되어 있는 상태였습니다.
-   - 또한 핵심 비즈니스 로직이라고 할 수 있는 부분도 같이 작성되어 있었기 때문에, 코드의 길이가 길어질수록 가독성의 측면에서 비효율적인 모습들을 확인할 수 있었습니다.
-</details>  
-  
-
-* * *  
-
-  
-
-# 5. 헥사고날 아키텍처  
+# 4. 헥사고날 아키텍처  
   
 ![헥사고날 적용 후 1](https://github.com/challenge-first/About/assets/134407121/8e10bdc0-6661-4d7e-b7e0-a9d7f23f15a4)  
 <br/>  
@@ -203,7 +178,7 @@
 
   
 
-# 6. EDA
+# 5. EDA
 
 ![image](https://github.com/challenge-first/About/assets/134407121/d850b520-e29c-48ae-bbf4-fd1044685003)  
   
