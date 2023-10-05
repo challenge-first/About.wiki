@@ -91,13 +91,16 @@
 </details>  
 
 * * *  
-## 3. 유저플로우  
+## 3. 유저플로우 및 와이어 프레임
 
 <br/>
 
 </br>
 
-![image](https://github.com/challenge-first/About/assets/134407121/04546e8d-1d20-4561-9110-1a4029b02d0c)  
+![image](https://github.com/challenge-first/About/assets/134407121/04546e8d-1d20-4561-9110-1a4029b02d0c) 
+  
+  
+- [와이어프레임](https://www.figma.com/file/6kasg0COYoY2Qk7SwlF5Hc/Untitled?type=design&node-id=0%3A1&mode=design&t=wGxcO2IGEjmwSL0G-1)
 
 * * *  
 
@@ -122,6 +125,9 @@
   
   
 - 서비스 내 기능들이 가져야 하는 요구사항들을 자체적으로 정의해보면서 보다 명료하게 프로젝트 계획을 수립했습니다.
+  
+
+- [요구사항 정립 docs](https://docs.google.com/spreadsheets/d/1_3bdAp0txg3JhhMErVB3xd_E_YKPo7NUnmRKZ1LDHVA/edit?usp=sharing)
 
 
 * * *  
