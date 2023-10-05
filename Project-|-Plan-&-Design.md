@@ -136,13 +136,13 @@
 <br/>  
   
 </br>
-  
-
-![image](https://github.com/challenge-first/.github/assets/134407121/6eda8274-429a-4386-9d76-c68cf1d83844)  
-
+ 
 ### 5.1 이벤트스토밍  
   
   
+![image](https://github.com/challenge-first/.github/assets/134407121/6eda8274-429a-4386-9d76-c68cf1d83844)  
+  
+ 
 - 이벤트스토밍 방식을 이용하여 서비스 간에 구분되는 Context를 식별했습니다.
   
   
@@ -152,11 +152,13 @@
 - 이후, 이들의 공통적인 특성을 기반으로 Binding Context을 추출했습니다.
 
 * * *  
-
-![image](https://github.com/challenge-first/.github/assets/134407121/9cd519d3-63bc-4b85-a39f-1b90d2ad61e4)  
   
 ### 5.2 컨텍스트 매핑  
   
+ 
+![image](https://github.com/challenge-first/.github/assets/134407121/9cd519d3-63bc-4b85-a39f-1b90d2ad61e4)  
+   
+ 
   
 - 이벤트 스토밍에서 추출된 Context들을 단순화했습니다.
   
@@ -167,12 +169,12 @@
 
 * * *  
   
-![image](https://github.com/challenge-first/.github/assets/134407121/2184c7ae-0fee-4034-862b-8c357aa4c9f6)  
-  
 ### 5.3 도메인 분리   
   
+    
+![image](https://github.com/challenge-first/.github/assets/134407121/2184c7ae-0fee-4034-862b-8c357aa4c9f6)  
   
- 
+  
 - 추출된 Binding Context를 도메인으로 재정립한 뒤, 서비스 간의 통신 방식을 결정했습니다.
   
   
@@ -182,19 +184,22 @@
 * * *  
 
 
-## 6. ERD  
+## 6. ERD    
+  
+ 
 ![image](https://github.com/challenge-first/About/assets/134407121/70c02422-987e-45d1-bcc8-87e59a1730d4)   
   
   
  - 모놀리스  
+
 <br/>   
   
-</br>  
+</br>   
+  
   
 ![image](https://github.com/challenge-first/.github/assets/134407121/3f813f99-be0e-44f8-bb5a-75d423ea0003)  
   
-  
-  
+      
 - MSA  
   
   
