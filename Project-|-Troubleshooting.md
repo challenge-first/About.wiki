@@ -2,10 +2,8 @@
 
 <details>
 <summary> 설계 </summary>  
-<br/>  
   
-</br>  
-
+ 
    - 기존 문제   
   
   
@@ -21,15 +19,9 @@
   
   
 <details>
-<summary> 적용 </summary>    
+<summary> 적용 </summary>  
   
-<br/>  
-  
-
-
-</br>
-  
-
+ 
    - 기존 문제
 
    - 먼저 분리된 서비스에서 장애발생 지점과 병목 지점 파악을 위해 분산 추적의 필요성을 느끼게 되었고 이는 Zipkin과 Micrometer를 이용하여 구현했습니다. 
