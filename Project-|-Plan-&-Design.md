@@ -173,7 +173,7 @@
 
 
 ## 6. ERD  
-  
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/7469d0ef-c984-4f13-87c5-b1490581bc45/62a27bce-f0af-45d3-ad9e-abb94cb36110/Untitled.png)  
 
 ![image](https://github.com/challenge-first/.github/assets/134407121/3f813f99-be0e-44f8-bb5a-75d423ea0003)  
   
