@@ -1,7 +1,7 @@
-# 1. MSA 설계
+# 1. MSA 설계 및 적용
 
 <details>
-<summary> 설명 </summary>  
+<summary> 설계 </summary>  
 <br/>  
   
 </br>  
