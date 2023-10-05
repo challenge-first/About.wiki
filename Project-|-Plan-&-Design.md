@@ -173,9 +173,17 @@
 
 
 ## 6. ERD  
-![image](https://github.com/challenge-first/About/assets/134407121/70c02422-987e-45d1-bcc8-87e59a1730d4) <br/>   
+![image](https://github.com/challenge-first/About/assets/134407121/70c02422-987e-45d1-bcc8-87e59a1730d4)   
   
-</br>  ![image](https://github.com/challenge-first/.github/assets/134407121/3f813f99-be0e-44f8-bb5a-75d423ea0003)  
   
-- 설명
+ - 모놀리스  
+<br/>   
+  
+</br>  
+  
+![image](https://github.com/challenge-first/.github/assets/134407121/3f813f99-be0e-44f8-bb5a-75d423ea0003)  
+  
+  
+  
+- MSA
 
