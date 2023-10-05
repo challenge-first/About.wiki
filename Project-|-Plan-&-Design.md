@@ -98,8 +98,15 @@
 </br>
 
 ![image](https://github.com/challenge-first/About/assets/134407121/04546e8d-1d20-4561-9110-1a4029b02d0c) 
+ 
+- 유저플로우  
   
+<br/>  
   
+</br> 
+  
+![image](https://github.com/challenge-first/About/assets/134407121/020a4507-8b3b-42fb-b78c-3acc874121b4)
+
 - [와이어프레임](https://www.figma.com/file/6kasg0COYoY2Qk7SwlF5Hc/Untitled?type=design&node-id=0%3A1&mode=design&t=wGxcO2IGEjmwSL0G-1)
 
 * * *  
