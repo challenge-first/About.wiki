@@ -91,15 +91,16 @@
 </details>  
 
 * * *  
-## 3. 유저플로우 및 와이어 프레임
-
-<br/>
-
-</br>
-
+## 3. 유저플로우 및 와이어 프레임  
+  
+ 
 ![image](https://github.com/challenge-first/About/assets/134407121/04546e8d-1d20-4561-9110-1a4029b02d0c) 
  
 - 유저플로우  
+  
+<br/>
+
+</br>  
   
   
 ![image](https://github.com/challenge-first/About/assets/134407121/020a4507-8b3b-42fb-b78c-3acc874121b4)
