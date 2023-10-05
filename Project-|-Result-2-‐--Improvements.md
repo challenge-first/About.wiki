@@ -25,14 +25,7 @@
 
 - 선착순 이벤트 시나리오대로 짧은 시간안에 많은 요청이 들어왔을 때 서버가 제대로 동작할 수 있는 최대 요청의 개수를 nGrinder를 사용해서 테스트하였습니다.단일 대기열 서버 구성시 동시 27,000개의 요청에서 TPS : 1684.6, MTT 4,863ms, 에러 없이 통과하였습니다. 저희가 목표로하는 20만건의 요청을 견디기 위해 Scale-out을 진행하는 도중, GateWayServer에서 병목현상이 일어나게 되어 Scale-out을 적용해도 성능 향상이 되지않는 문제가 발생하였고 GateWayServer를 Scale-up 하여 해결했습니다. 결과적으로, 대기열 서버 3대로 구성하였을 시 동시 255,000개의 요청에서 TPS : 1991.2 MTT :7136ms, 에러없이 통과하여 목표를 달성하였습니다.
   
-  
-- [선착순 이벤트 Scheduler 서버 Repository](https://github.com/challenge-first/event-scheduler-server)   
-  
 
-- [선착순 이벤트 대기열 Repository](https://github.com/challenge-first/event-waiting-server)  
-  
-
-- [선착순 이벤트 쿠폰 서버 Repository](https://github.com/challenge-first/event-coupon-server)   
   
 * * *  
 
