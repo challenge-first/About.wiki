@@ -18,9 +18,6 @@
 <br/>  
   
 </br>
-    
-  
-![MaybeZone](https://github.com/challenge-first/About/assets/134407121/be98488d-78ae-4e8c-91a8-f91b3962981d)  
 
   
 - [시연 영상](https://youtu.be/2ey6WT7xDc0?si=5JjYzkGk7hrGTJuZ)  
