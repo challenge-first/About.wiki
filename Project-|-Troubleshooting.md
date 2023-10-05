@@ -126,7 +126,16 @@
 
    - 최종적으로 스케줄링 서버를 단일로 구성하게 되면 장애에 취약하므로 다중 서버로 구성하였고 각 스케줄링 서버마다 스케줄리의 중복실행 방지를 위해 락을 선점한 스케줄러가 동작할 수 있도록 SchedulerLock을 이용하여 이벤트 아키텍처를 설계 및 구현할 수 있었습니다.
 </details>  
+  
+  
+  
+- [선착순 이벤트 Scheduler 서버 Repository](https://github.com/challenge-first/event-scheduler-server)   
+  
 
+- [선착순 이벤트 대기열 Repository](https://github.com/challenge-first/event-waiting-server)  
+  
+
+- [선착순 이벤트 쿠폰 서버 Repository](https://github.com/challenge-first/event-coupon-server)   
 
 
 # 3. 데이터 검색 & 조회  
