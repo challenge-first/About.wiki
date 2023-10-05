@@ -142,13 +142,6 @@
 
 </br>
 
-<br/>
-  
-  
-
-
-</br>  
-
 * * *  
 
 ![image](https://github.com/challenge-first/.github/assets/134407121/9cd519d3-63bc-4b85-a39f-1b90d2ad61e4)  
@@ -165,13 +158,6 @@
 <br/>  
   
 
-
-</br>  
-
-<br/>
-
-  
-  
 
 </br>  
 
