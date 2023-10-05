@@ -30,10 +30,26 @@
 </details>  
   
   
+  
+* * *  
+  
+ 
+  
 # 2. 선착순 이벤트 구현
   
   
-![image](https://github.com/challenge-first/About/assets/134407121/9963ceea-8b8b-4b8c-8480-e950752c3b59)
+![image](https://github.com/challenge-first/About/assets/134407121/9963ceea-8b8b-4b8c-8480-e950752c3b59)  
+  
+  
+  
+  
+- [선착순 이벤트 Scheduler 서버 Repository](https://github.com/challenge-first/event-scheduler-server)   
+  
+
+- [선착순 이벤트 대기열 Repository](https://github.com/challenge-first/event-waiting-server)  
+  
+
+- [선착순 이벤트 쿠폰 서버 Repository](https://github.com/challenge-first/event-coupon-server)   
 
   
   
@@ -128,18 +144,15 @@
 </details>  
   
   
+* * *  
   
-- [선착순 이벤트 Scheduler 서버 Repository](https://github.com/challenge-first/event-scheduler-server)   
-  
-
-- [선착순 이벤트 대기열 Repository](https://github.com/challenge-first/event-waiting-server)  
-  
-
-- [선착순 이벤트 쿠폰 서버 Repository](https://github.com/challenge-first/event-coupon-server)   
-
+ 
 
 # 3. 데이터 검색 & 조회  
   
+  
+  
+- [상품 Repository](https://github.com/challenge-first/product-server) 
   
 
 - 대량 데이터를 조회하는데 JPQL을 사용하였는데 이는 복잡한 동적 쿼리로 인하여 코드 가독성 문제를 발견했고,조회의 성능면에서도 평균 50초라는 상당히 긴 응답 시간 문제를 확인할 수 있었습니다. 또 페이지로 조회되는 방식에서 전체 페이지의 크기가 증가함에 따라 조회해야하는 컬럼의 개수도 함께 증가하면서 성능저하의 문제가 발생하는 것을 확인할 수 있었습니다. 
@@ -148,7 +161,14 @@
 
 - DB 인덱싱을 이용하여 불필요한 조회를 줄였고 주어진 카테고리와 검색어 조건절을 만족하는 커버링 인덱싱을 추가적을 도입해서 더욱 빠른 성능을 보여줄 수 있도록 쿼리 튜닝을 추가적으로 진행했습니다. 그리고 양쪽으로 와일드 카드를 사용한 패턴 매칭을 시도하는 기존 비트리 인덱스를 풀텍스트 인덱싱으로 전환하여 좀 더 유연하고 정확한 검색이 가능한 서비스를 구축할 수 있었습니다.
 
-- 페이지 조회는 no offset 방식을 사용하여 다음 페이지의 유무만을 파악하는 방식으로 성능 최적화를 시도했습니다. 기존 offset에서는 마지막 페이지 조회를 위해 모든 데이터를 조회해야 했기 때문에 불필요한 조회도 발생했으나 현재는 마지막을 조회한 데이터의 id 값을 기준으로 요청한 페이지의 데이터만 조회할 수 있게 변경했습니다.
+- 페이지 조회는 no offset 방식을 사용하여 다음 페이지의 유무만을 파악하는 방식으로 성능 최적화를 시도했습니다. 기존 offset에서는 마지막 페이지 조회를 위해 모든 데이터를 조회해야 했기 때문에 불필요한 조회도 발생했으나 현재는 마지막을 조회한 데이터의 id 값을 기준으로 요청한 페이지의 데이터만 조회할 수 있게 변경했습니다.  
+  
+  
+  
+* * *  
+  
+ 
+
 
 # 4. 동시성 제어
 
@@ -160,6 +180,10 @@
 
 - 추가적으로 분산락을 이용한 동시성 제어도 고려해봤으나, 분산락의 락 획득,해제 과정에서 발생하는 시간 지연이 비관적 락보다 클 것이라고 예상했기 때문에 이번 프로젝트에서는 비관적 락을 사용했습니다.
   
+  
+* * *  
+  
+ 
   
 # 5. 동기/비동기
 
